@@ -44,4 +44,4 @@ function gpDeleteAll(){if(!confirm('Delete all GarPrice data stored in this brow
 function gpNet(){const e=document.getElementById('netState');if(e)e.textContent=navigator.onLine?'Online':'Offline'}
 addEventListener('online',gpNet);addEventListener('offline',gpNet);gpNet();
 if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
-</script></body></html>
+</script><script src="v102-fixes.js"></script></body></html>
